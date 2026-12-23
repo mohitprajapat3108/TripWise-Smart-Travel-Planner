@@ -134,9 +134,11 @@ Trip information and theme preferences are stored in the browser's localStorage.
 - Travel recommendations
 
 **Screenshots**
+**Screenshot 1**
+![Screenshot 1](screenshots/PRojectimage1.jpg)
 
-
-
+**Screenshot 2**
+![Screenshot 2](screenshots/ProjectImage.jpg)
 
 **Author**
 
