@@ -137,6 +137,7 @@ Trip information and theme preferences are stored in the browser's localStorage.
 
 
 
+
 **Author**
 
 Developed as a Web Development Capstone Project at Scaler School of Technology by Mohit Prajapat.
