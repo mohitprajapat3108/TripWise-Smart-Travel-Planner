@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TripWise: Smart Travel Planner</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong class="logo">TripWise</strong>
+  <form id="searchForm" novalidate>
+    <input id="search" placeholder="Search a city" aria-label="Search a city" autocomplete="off">
+    <div id="results"></div>
+  </form>
+  <span id="selected"></span><span id="busy" hidden>Loading…</span>
+  <button data-view="saved">Saved trips</button><button data-view="compare">Compare</button>
+  <button data-action="refresh">Refresh</button><button data-action="theme">Theme</button>
+</header>
+<nav>
+  <button data-view="dashboard">Dashboard</button><button data-action="focus">Search</button>
+  <button data-view="saved">Saved trips</button><button data-view="compare">Compare</button>
+  <button data-view="itinerary">Itinerary</button><button data-view="settings">Settings</button>
+</nav>
+<main id="main"></main>
+<dialog id="modal"></dialog>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
